@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Cartão Pessoal</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Biblioteca de Ícones FontAwesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <main class="card-container">
+        <!-- Botão de alternância de tema -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar tema claro/escuro">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <!-- Cabeçalho do Perfil -->
+        <header class="profile-header">
+            <!-- Substitua o src abaixo pela URL da sua foto ou caminho local -->
+            <img src="foto-portifolio2.jpg" alt="Foto de Perfil" class="profile-avatar">
+            <h1>Kawan G. Aquino</h1>
+            <p class="tagline">Estudante de Desenvolvimento de Sistemas/Estagiario Da Prefeitura De Diadema</p>
+        </header>
+
+        <!-- Biografia Curta -->
+        <section class="bio-section">
+            <h2>Sobre Mim</h2>
+            <p>
+                Olá! Sou apaixonado por inovação, lógica de programação e sou muito curioso. 
+            Atualmente estou aprendendo desenvolvimento web e construindo meus primeiros projetos,como esse portifólo.
+            </p>
+        </section>
+
+        <!-- Galeria de Projetos Recentes -->
+        <section class="projects-section">
+            <h2>Projetos Recentes</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-id-card"></i></div>
+                    <h3>Cartão Pessoal</h3>
+                    <p>Este próprio portfólio: um cartão de visita digital feito com HTML, CSS e JavaScript.</p>
+                    <a href="https://github.com/SEU-USUARIO/cartao-pessoal" target="_blank" class="project-link">
+                        <i class="fa-solid fa-code"></i> Ver código
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <h3>Calculadora Simples</h3>
+                    <p>Calculadora básica com as quatro operações, construída para praticar lógica de programação.</p>
+                    <a href="https://github.com/SEU-USUARIO/calculadora-simples" target="_blank" class="project-link">
+                        <i class="fa-solid fa-code"></i> Ver código
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Lista de Tarefas</h3>
+                    <p>To-do list para organizar tarefas do dia a dia, com adição e remoção de itens.</p>
+                    <a href="https://github.com/SEU-USUARIO/lista-tarefas" target="_blank" class="project-link">
+                        <i class="fa-solid fa-code"></i> Ver código
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Links de Redes Sociais -->
+        <section class="social-section">
+            <h2>Conecte-se Comigo</h2>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://instagram.com" target="_blank" class="social-btn"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+        </section>
+
+        <!-- Formulário de Recados -->
+        <section class="contact-section">
+            <h2>Deixe um Recado</h2>
+            <form id="recado-form" action="https://formspree.io/f/xgogqnao" method="POST">
+                <div class="input-group">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: Maria Silva" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Seu E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva seu recado aqui..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Enviar Recado</button>
+            </form>
+            <!-- Mensagem de confirmação gerada via JS -->
+            <p id="form-feedback" class="feedback-message"></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
